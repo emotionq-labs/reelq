@@ -2,6 +2,12 @@
 
 **English** · [한국어](HISTORY.ko.md)
 
+## GitHub repository
+
+The public repository follows the EmotionQ Labs Git flow policy. The default branch is `develop`. Both
+`main` and `develop` require pull requests, up-to-date branches, passing Linux, macOS and Windows tests, and the
+`branch-policy` check. GitHub accepts merge commits for pull requests.
+
 ## Tried against the real API
 
 Nothing yet. All operations are covered by the fake-server tests and `scripts/check_spec.py` only.

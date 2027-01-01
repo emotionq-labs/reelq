@@ -11,12 +11,13 @@ terminal, a script or an AI agent. Sibling of [masterq](https://github.com/emoti
   interrupted command can be continued with `reelq jobs wait`.
 - **Made for scripts.** `--json` prints one object, exit codes tell failures apart, `--dry-run` sends nothing.
 
-> Status: `0.1.0`, unreleased. Requests are checked against the published API description and a fake server. What has
-> been tried against the real API is listed in [docs/HISTORY.md](docs/HISTORY.md).
+> Requests are checked against the published API description and a fake server. What has been tried against the real API
+> is listed in [docs/HISTORY.md](docs/HISTORY.md).
 
 ## Install
 
-Needs Rust stable. `ffprobe` (part of ffmpeg) is used to measure inputs for the cost estimate.
+Download a binary from [GitHub Releases](https://github.com/emotionq-labs/reelq/releases) or install from source with
+Rust stable. `ffprobe` (part of ffmpeg) is used to measure inputs for the cost estimate.
 
 ```bash
 cargo install --path crates/reelq-cli
@@ -86,4 +87,5 @@ Job records (including prompts) and the key are stored in `~/Library/Application
 
 ## License
 
-MIT or Apache-2.0, at your choice. The LTX service and its models have their own terms.
+The code and contributions are available under either the [MIT License](LICENSE-MIT) or the
+[Apache License 2.0](LICENSE-APACHE), at your choice. The LTX service and its models have their own terms.
