@@ -2,6 +2,12 @@
 
 [English](HISTORY.md) · **한국어**
 
+## GitHub 저장소
+
+공개 저장소는 EmotionQ Labs의 Git flow 정책을 따른다. 기본 브랜치는 `develop`이다. `main`과 `develop`에 병합하려면
+pull request를 열고 대상 브랜치의 최신 변경을 반영한 뒤 Linux, macOS, Windows 테스트와 `branch-policy` 검사를
+통과해야 한다. GitHub에서 pull request는 merge commit으로 병합한다.
+
 ## 실제 API로 확인한 것
 
 아직 없음. 모든 기능은 가짜 서버 테스트와 `scripts/check_spec.py`로만 확인했다.

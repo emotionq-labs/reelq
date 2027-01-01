@@ -86,4 +86,5 @@ Job records (including prompts) and the key are stored in `~/Library/Application
 
 ## License
 
-MIT or Apache-2.0, at your choice. The LTX service and its models have their own terms.
+The code and contributions are available under either the [MIT License](LICENSE-MIT) or the
+[Apache License 2.0](LICENSE-APACHE), at your choice. The LTX service and its models have their own terms.
