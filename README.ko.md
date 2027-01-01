@@ -11,12 +11,12 @@
   이어갈 수 있습니다.
 - **스크립트에 맞췄습니다.** `--json`은 객체 하나를 출력하고, 종료 코드로 실패 원인을 구분하며, `--dry-run`은 아무것도 보내지 않습니다.
 
-> 상태: `0.1.0`, 릴리스 전. 요청은 공개된 API 명세와 가짜 서버로 검사했습니다. 실제 API로 확인한 범위는
-> [docs/HISTORY.ko.md](docs/HISTORY.ko.md)에 있습니다.
+> 요청은 공개된 API 명세와 가짜 서버로 검사했습니다. 실제 API로 확인한 범위는 [docs/HISTORY.ko.md](docs/HISTORY.ko.md)에 있습니다.
 
 ## 설치
 
-Rust stable이 필요합니다. 예상 비용을 계산할 때 `ffprobe`(ffmpeg에 포함)로 입력을 측정합니다.
+[GitHub Releases](https://github.com/emotionq-labs/reelq/releases)에서 바이너리를 받거나 Rust stable로 소스에서 설치할 수 있습니다.
+예상 비용을 계산할 때 `ffprobe`(ffmpeg에 포함)로 입력을 측정합니다.
 
 ```bash
 cargo install --path crates/reelq-cli

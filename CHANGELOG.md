@@ -7,6 +7,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/) and the proje
 
 ## [Unreleased]
 
+## [0.1.0] - 2027-01-01
+
 ### Added
 - `reelq`: every generation, editing, post-production and translation operation of the LTX API (V2).
 - Cost estimate and confirmation before paid requests; `--dry-run`, `--json`, exit codes.
