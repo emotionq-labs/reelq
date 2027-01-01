@@ -85,4 +85,5 @@ LTX가 정합니다. 비용을 예상할 수 없을 때(원격 입력, `ffprobe`
 
 ## 라이선스
 
-MIT 또는 Apache-2.0 중 선택할 수 있습니다. LTX 서비스와 모델에는 별도 약관이 적용됩니다.
+코드와 기여물에 적용할 라이선스는 [MIT License](LICENSE-MIT)와 [Apache License 2.0](LICENSE-APACHE) 중 선택할 수 있습니다.
+LTX 서비스와 모델에는 별도 약관이 적용됩니다.
